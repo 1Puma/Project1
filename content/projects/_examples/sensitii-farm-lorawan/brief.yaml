@@ -1,0 +1,26 @@
+title: "Sensitii-class farm sensing (example)"
+one_liner: "LoRaWAN soil + flood-adjacent sensing with edge gateway and cloud alerts."
+what_was_done: |
+  Example brief for pipeline demos. Illustrative farm deployment using Sensitii-style
+  sensors: moisture + water-level proxies, LoRaWAN uplinks, gateway decode, cloud rules
+  for irrigation advice and early flood-risk alerts along a drainage ditch. Also sketch
+  yard object/asset tracking as an alternate system using the same packet path.
+stack:
+  - LoRaWAN
+  - MQTT
+  - Python codec
+  - Cloud rules engine
+domains_hint:
+  - lorawan
+  - iot-case-study
+  - compute
+links:
+  github: ""
+  live: ""
+assets_available: []
+constraints:
+  - Battery life on end nodes
+  - Rural backhaul
+  - False-positive cost for flood alerts
+fictionalized: true
+desired_angle: case-study
