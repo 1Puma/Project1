@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://1puma.local/schemas/portfolio-project.json",
+  "title": "PortfolioProjectMeta",
+  "type": "object",
+  "required": ["slug", "status", "categories", "primary_angle"],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "status": {
+      "type": "string",
+      "enum": [
+        "inbox",
+        "topic-locked",
+        "outlined",
+        "draft",
+        "visuals-specced",
+        "review",
+        "approved",
+        "published"
+      ]
+    },
+    "primary_angle": {
+      "type": ["string", "null"],
+      "enum": ["eob", "feature", "upgrade", "case-study", null]
+    },
+    "primary_category": { "type": ["string", "null"] },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "apps",
+          "cloud-config",
+          "python",
+          "raspberry-pi",
+          "lorawan",
+          "cybersecurity",
+          "compute",
+          "sales-ops",
+          "graphic-design",
+          "iot-case-study"
+        ]
+      }
+    },
+    "fictionalized": { "type": "boolean" },
+    "iterate_from": { "type": ["string", "null"] },
+    "force": { "type": "boolean" },
+    "topic_statement": { "type": "string" },
+    "alternate_systems": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "created": { "type": "string" },
+    "updated": { "type": "string" }
+  }
+}

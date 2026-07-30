@@ -1,0 +1,12 @@
+# Portfolio projects index — consumed by future site/
+projects: []
+# Example entry shape:
+# - slug: sensitii-farm-lorawan
+#   title: "..."
+#   primary_category: lorawan
+#   categories: [lorawan, iot-case-study]
+#   cover_image: content/assets/covers/sensitii-farm-lorawan.webp
+#   status: published
+#   paths:
+#     project: content/projects/sensitii-farm-lorawan
+#     blog: content/blogs/_published/sensitii-farm-lorawan.md

@@ -1,0 +1,9 @@
+---
+description: Portfolio content pipeline — use when writing projects, blogs, covers, or publishing portfolio content
+globs:
+  - content/**
+  - skills/portfolio-content-pipeline/**
+alwaysApply: false
+---
+
+When creating or updating portfolio project write-ups, blogs, covers, or publish indexes, follow `skills/portfolio-content-pipeline/SKILL.md` and the stage prompts under `skills/portfolio-content-pipeline/prompts/`. Do not invent a parallel content layout.

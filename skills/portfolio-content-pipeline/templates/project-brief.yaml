@@ -1,0 +1,16 @@
+# slug: example-slug
+# Copy to content/projects/_inbox/<slug>.yaml then run pipeline stage 1.
+
+title: ""
+one_liner: ""
+what_was_done: |
+  Paste raw notes here. Messy is fine.
+stack: []
+domains_hint: []   # e.g. lorawan, cybersecurity, sales-ops
+links:
+  github: ""
+  live: ""
+assets_available: []  # paths or descriptions of screenshots you already have
+constraints: []
+fictionalized: false
+desired_angle: ""    # eob | feature | upgrade | case-study | leave empty for agent
