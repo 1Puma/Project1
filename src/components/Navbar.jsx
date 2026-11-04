@@ -58,6 +58,12 @@ export const Navbar = () => {
             </a>
           ))}
           <Link
+            to="/study"
+            className="text-foreground/80 hover:text-primary transition-colors duration-300"
+          >
+            Study
+          </Link>
+          <Link
             to="/blog"
             className="text-foreground/80 hover:text-primary transition-colors duration-300"
           >
@@ -93,6 +99,13 @@ export const Navbar = () => {
                 {item.name}
               </a>
             ))}
+            <Link
+              to="/study"
+              className="text-foreground/80 hover:text-primary transition-colors duration-300"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Study
+            </Link>
             <Link
               to="/blog"
               className="text-foreground/80 hover:text-primary transition-colors duration-300"
